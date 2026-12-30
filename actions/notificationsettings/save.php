@@ -40,6 +40,6 @@ foreach ($subscriptions as $method => $subscription) {
 	}
 }
 
-elgg_register_success_message(elgg_echo('notifications:subscriptions:success'));
+system_message(elgg_echo('notifications:subscriptions:success'));
 
 forward(REFERER);

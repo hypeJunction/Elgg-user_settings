@@ -17,7 +17,7 @@ if ($plugin_id) {
 	$plugin = elgg_get_plugin_from_id($plugin_id);
 
 	if (!$plugin) {
-		elgg_register_error_message(elgg_echo('PluginException:InvalidID', array($plugin_id)));
+		register_error(elgg_echo('PluginException:InvalidID', array($plugin_id)));
 		forward(REFERER);
 	}
 

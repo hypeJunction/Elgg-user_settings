@@ -3,7 +3,7 @@
 $entity = elgg_extract('entity', $vars, elgg_get_page_owner_entity());
 
 if (!$entity instanceof ElggUser || !$entity->canEdit()) {
-	elgg_register_error_message(elgg_echo("profile:noaccess"));
+	register_error(elgg_echo("profile:noaccess"));
 	return;
 }
 
